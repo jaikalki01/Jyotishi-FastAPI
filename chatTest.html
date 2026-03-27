@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FastAPI WebSocket Chat Test</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      padding: 20px;
+    }
+
+    .box {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button.disconnect {
+      background: #dc2626;
+    }
+
+    textarea {
+      height: 70px;
+    }
+
+    .log {
+      margin-top: 15px;
+      background: #0b0b0b;
+      color: #00ff9c;
+      padding: 10px;
+      height: 320px;
+      overflow-y: auto;
+      font-family: monospace;
+      font-size: 13px;
+      border-radius: 6px;
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .row button {
+      width: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>🧪 FastAPI Chat WebSocket Test</h2>
+
+  <label>Room ID</label>
+  <input id="roomId" placeholder="room_3a50af061f234e6abcaac9b930c7df71" />
+
+  <label>JWT Token</label>
+  <input id="token" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..." />
+
+  <div class="row">
+    <button onclick="connect()">Connect</button>
+    <button class="disconnect" onclick="disconnect()">Disconnect</button>
+  </div>
+
+  <label>Message</label>
+  <textarea id="message" placeholder="Type your message..."></textarea>
+  <button onclick="sendMessage()">Send</button>
+
+  <div class="log" id="log"></div>
+</div>
+
+<script>
+  let socket = null;
+
+  function log(msg) {
+    const box = document.getElementById("log");
+    box.innerHTML += msg + "<br/>";
+    box.scrollTop = box.scrollHeight;
+  }
+
+  function connect() {
+    const roomId = document.getElementById("roomId").value.trim();
+    const token = document.getElementById("token").value.trim();
+
+    if (!roomId || !token) {
+      alert("Room ID and Token required");
+      return;
+    }
+
+    const wsUrl = `wss://fastapi.jyotishionline.com/chat/ws/${roomId}?token=${token}`;
+    socket = new WebSocket(wsUrl);
+
+    socket.onopen = () => log("✅ CONNECTED");
+    socket.onclose = (e) => log(`❌ DISCONNECTED (code=${e.code})`);
+    socket.onerror = () => log("⚠️ SOCKET ERROR");
+
+    socket.onmessage = (event) => {
+      const data = JSON.parse(event.data);
+
+      if (data.type === "message") {
+        const m = data.message;
+        log(`📩 ${m.sender_user_id}: ${m.content}`);
+      } else {
+        log("ℹ️ " + event.data);
+      }
+    };
+  }
+
+  function sendMessage() {
+    if (!socket || socket.readyState !== WebSocket.OPEN) {
+      alert("Socket not connected");
+      return;
+    }
+
+    const text = document.getElementById("message").value.trim();
+    if (!text) return;
+
+    const payload = {
+      content: text,
+      metadata: {
+        source: "html-test"
+      }
+    };
+
+    socket.send(JSON.stringify(payload));
+    log("📤 SENT: " + text);
+    document.getElementById("message").value = "";
+  }
+
+  function disconnect() {
+    if (socket) {
+      socket.close();
+      socket = null;
+    }
+  }
+</script>
+
+</body>
+</html>

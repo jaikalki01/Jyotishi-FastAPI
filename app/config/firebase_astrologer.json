@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "astrologer-pandit",
+  "private_key_id": "e920d44e60e4aaa8a3551f5beefecf0caa85a8d11",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDEumw9jSlY6+xX\nAqHE7o5Z0G1s5aPSmW6hKwo0fREvkgPUryIuw9vd0aN3qkyxdanSFZ+VtlzYyDA6\nEMmITceishsvNCJEpRIu1Xs7txLF4521gWICNETUSZHswQuQVteLTvzAl4Zkyw+V\nCyvpTlT0mtXwPp5OPhtHvb+pXNoJRjnjuvHQNY9U7Pdle6BYdAOkxGy0D+kT2X9K\nfPbMFtrAE4LQ+ojfbMld6/SnvLjDPAzlWWpvPJ6W38Ftdmhh0CY2tOoABX0RQdy2\nV5JqYcFbqvk0Ut0suG4fmFxHQa1Fwb8ECBVTSY3aUqFtZ+QwaIlBzk3wD9UrGl0v\nJaUKZ0nxAgMBAAECggEAV33bZrJxiZj/FqFWhalcyMff6pbkuWRAZdAo7TgUHRZw\nurWa27aCgY/bBfzIuAGu4X55Z1Ff0I+TlzdhEcwZtZtFaMRkWygYwphyAphEcprs\nyEy+5GEPnWQM0ID4XhypJs0drp+VBx2iE/SQdmW+dbyo2fxXVk/bvRe/9hgT5hw7\ns6zeIotR8skDRC5gJdzRC8CS+o2UHRN7DJdoDdDSqzIYZqXBl4oQPxtbUInr+lnl\nu43QpG+ckQ5RdQ4/sHSuJlZvnG9675p/J69PZzPXiY8xzDqRkkkYr7nBwJFY/cV/\nTWEGX0GgAvPAIpvKxZgXTdH/zcH/xe/y6lhiAsJsGwKBgQDx+B62Mt66cq0iJgIV\nBsrV2Ld5WNqISJgnOaXRS7l5YJO/qMxT8a0OIaINk+Obd73/hD6hokf0KKWlJstN\nF3n6rlxVKKewfFSAdQkmhDo6SjhdluOrpY5LzWo9b2VoSCv6a75X5N9IJQTjCDc5\nItVkwyLPa23bIIPZ75Vm7sSmPwKBgQDQIrqO/7PrqYF3EpY/z94AgF1UA7NpURRz\nrxjHHXMDeLV/SFNgDlwTEy/Ms9PyA2D/JGPmBkkzJO18TdaL1jKBP3LvlzDnpYBv\n/CkobR+526PBb6lrTiWZCDnZxOamlq90LUU9og96U+nAHRbeV/cmLpT1tD5uj2AC\nfhfKdUXjzwKBgC9wlwzfwl1JuHoWe5gFweTVXXt0GTxZB0PBgKodL5sFfVI5VP4s\nRuKbY3tIAHrtqhmbou/rsjHDel570aYmsSqd3spvcxkd9y9MQuQDTqs4+/4VZEO1\n7MUd2/N5kKc2ZzDsyN/Qppotb9zXMoSIONBNldiW1m383PzwhRkuPO3fAoGBALk3\nLm0yfxmnrd4YXDxM7nHjySmKYY3G6TxJBPOr8T2VnW23HvrLzIPs/wxaurES8K4b\n5Ao+bcVlhzCm09V8t1Ts8YrkMFDzpmgBLV8cPK9YFVF93HXxBOQ5vcFcxyRX06q+\n3m8KWFuzcL/VIxSZkwYXTdeYnjYkwHt3WhSAZ8FhAoGBAM9oCLtUX33jzSyhTZQ8\nnkdmNkufFhcWyybwRrkN6BeM/+VfObgF/Q+1Wgh/uG4lv72bVgEX/x0DynSUsJ4P\n24nRv51aYdq/CXzwNqj06Bl1O6cYr0Ev9nr+jOttC3c6hD5vNBjqNIUmZll2NFKA\njkRsAXnbWdMufY8ZKRYi4bvi\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@astrologer-pandit.iam.gserviceaccount.com",
+  "client_id": "1105332355892296926362",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40astrologer-pandit.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
